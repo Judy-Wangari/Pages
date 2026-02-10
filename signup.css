@@ -1,0 +1,229 @@
+/* Reset default margins and padding */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(to bottom right, #b8dfe6 0%, #d4f1f4 50%, #a8e6e3 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 40px 20px;
+}
+
+/* MAIN CONTAINER  */
+.formContainer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    background: linear-gradient(135deg, #dff0f0 0%, #e8f6f6 25%, #f5fafa 50%, #e0f2f2 75%, #cce8e8 100%);
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    max-width: 1500px;
+    width: 70%;
+    min-height: 600px;
+}
+
+/* LEFT SIDE - Form Section */
+.formSection {
+    flex: 1;
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 20px;
+    max-width: 47%;
+    margin: 5%;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow-y: auto; /* Allow scrolling if content is too tall */
+}
+
+.formSection h1 {
+    font-size: 42px;
+    color: #4a7c7e;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.sub {
+    font-size: 16px;
+    color: #a0b4b7;
+    margin-bottom: 30px;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: none;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px 20px 14px 50px;
+    margin-bottom: 16px;
+    border: 2px solid #e8f4f5;
+    border-radius: 12px;
+    font-size: 15px;
+    background-color: #f8fcfc;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #7dd3d0;
+    background-color: white;
+}
+
+/* Input Icons - Using background SVGs */
+input#first,
+input#last {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="7" r="3" stroke="%235eb9b4" stroke-width="1.5"/><path d="M4 17c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="%235eb9b4" stroke-width="1.5" stroke-linecap="round"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 18px center;
+    background-size: 20px;
+}
+
+input#email {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 6l7 5 7-5M3 6v8c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V6M3 6c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" stroke="%235eb9b4" stroke-width="1.5" stroke-linecap="round"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 18px center;
+    background-size: 20px;
+}
+
+input#number {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M6 3h8c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2z" stroke="%235eb9b4" stroke-width="1.5"/><line x1="7" y1="7" x2="13" y2="7" stroke="%235eb9b4" stroke-width="1.5"/><line x1="7" y1="10" x2="13" y2="10" stroke="%235eb9b4" stroke-width="1.5"/><line x1="7" y1="13" x2="10" y2="13" stroke="%235eb9b4" stroke-width="1.5"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 18px center;
+    background-size: 20px;
+}
+
+input#password,
+input#confirmpassword {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="4" y="9" width="12" height="8" rx="1" stroke="%235eb9b4" stroke-width="1.5"/><path d="M7 9V6a3 3 0 016 0v3" stroke="%235eb9b4" stroke-width="1.5" stroke-linecap="round"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 18px center;
+    background-size: 20px;
+}
+
+/* Button Styling */
+.button {
+    margin: 10px 0 15px 0;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #6fc9c5 0%, #5eb9b4 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(94, 185, 180, 0.3);
+}
+p{
+    color: red; font-size: 14px; margin: 5px 0;
+}
+
+button[type="submit"]:hover {
+    background: linear-gradient(135deg, #5eb9b4 0%, #4da9a4 100%);
+    box-shadow: 0 6px 20px rgba(94, 185, 180, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Form Footer */
+.form-footer {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.form-footer a {
+    color: #6fc9c5;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.form-footer a:hover {
+    color: #4da9a4;
+    text-decoration: underline;
+}
+
+.form-footer span {
+    display: block;
+    font-size: 14px;
+    color: #7a8e91;
+}
+
+/* RIGHT SIDE - Image Section */
+.formImage {
+    flex: 1;
+    background: linear-gradient(to bottom, 
+        #4a8b87 0%,
+        #6aada9 20%, 
+        #8dc9c5 40%, 
+        #a8e6e3 60%, 
+        #c5f0ed 80%, 
+        #e0f8f6 100%
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: visible;
+    border-radius: 30px;
+    min-height: 400px;
+}
+
+.formImage img {
+    position: relative;
+    z-index: 2;
+    max-width: 70%;
+    max-height: 550px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.1));
+    border-radius: 50px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .formContainer {
+        flex-direction: column;
+        max-width: 450px;
+        width: 90%;
+    }
+    
+    .formSection {
+        max-width: 100%;
+        margin: 20px;
+        padding: 30px 25px;
+    }
+    
+    .formSection h1 {
+        font-size: 32px;
+    }
+    
+    .formImage {
+        min-height: 250px;
+    }
+}
